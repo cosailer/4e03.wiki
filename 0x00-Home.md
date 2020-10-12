@@ -12,6 +12,8 @@ E4 and S4 looks similar
 
 M4 looks different, without the front LED light
 
+# wiki layout
+
 This wiki is divided into the following sections:
 
 [0x01 specifications](https://github.com/cosailer/4e03/wiki/specifications)
