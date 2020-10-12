@@ -1,7 +1,5 @@
-# specifications for E4 and S4
-
 # hardware
-**E4:**
+**[E4]**
 
 epilot_E4.pdf is the schematic of hardware version E4, the main components are listed below:
 * main controller: atmega168pa
@@ -17,7 +15,7 @@ front picture of the of E4 PCB (source image is larger):
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_front_s.jpg" height="400">
 
-**S4:**
+**[S4]**
 
 epilot_S4.pdf is the schematic of hardware version S4, the main difference of E4 and S4 in hardware is that all diodes after cells are replaced by field-effect transistors, which may increase the overall efficiency and the decrease heating (more comments can be found here: [Epilot E4 Review](https://mysku.ru/blog/china-stores/64575.html))
 
@@ -58,8 +56,6 @@ the firmware from both versions E4 and S4 seem identical, they offer the followi
 
 The original firmware has the following known problems:
 
-1, when output charging current is below around 100mA, the output is turned off, this is problematic for low current applications.
-
-2, cell cutoff output voltage is around 3V, not adjustable for power cells
-
-3, self discharge current is a little high.
+1. when output charging current is below around 100mA, the output is turned off, this is problematic for low current applications.
+2. cell cutoff output voltage is around 3V, not adjustable for power cells
+3. self discharge current is a little high.
