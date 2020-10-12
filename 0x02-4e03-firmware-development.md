@@ -1,5 +1,9 @@
 the preliminary avr code is complete, below are some notes:
 
+
+* 2.5v LDO U2: unknow (marking "A521"), replaced with 2.8v LDO TPS79928DDCR (marking "AWX")
+
+
 1, timer0 is used to generate 32ms trigger, which is used for global timing. since there are many timing requirements, a global timer is preferred.
 2, the powerful u8g2 library is used, each cell voltage is displayed even when usb output is discharging 
 3, 3 additional status is also shown: if the usb port has loads, if the internal boost converter is turned on, if therer is input voltage. the chip vcc and usb output voltage is also shown.
