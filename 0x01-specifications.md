@@ -57,6 +57,9 @@ the firmware from both versions E4 and S4 seem identical, they offer the followi
 18. in SOS light on state, short press button to turn off LED light
 
 The original firmware has the following known problems:
+
 1, when output charging current is below around 100mA, the output is turned off, this is problematic for low current applications.
+
 2, cell cutoff output voltage is around 3V, not adjustable for power cells
+
 3, self discharge current is a little high.
