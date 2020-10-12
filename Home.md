@@ -14,9 +14,9 @@ M4 looks different, without the front LED light
 
 This wiki is divided into the following sections:
 
-stock specifications
+[stock specifications](https://github.com/cosailer/4e03/wiki/specifications)
 
-4e03 implementation
+[4e03 implementation](https://github.com/cosailer/4e03/wiki/specifications)
 
-future developments
+[future developments](https://github.com/cosailer/4e03/wiki/specifications)
 
