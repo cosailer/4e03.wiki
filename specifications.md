@@ -1,0 +1,1 @@
+the firmware from both versions E4 and S4 seem identical
