@@ -6,7 +6,7 @@ There are two hardware versions(E4 and S4) that I know, but currently version E4
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_cover.jpg" height="200">
 
-E4 and S4 looks similar
+E4 and S4 look similar
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_cover.jpg" height="200">
 
