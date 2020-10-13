@@ -16,7 +16,7 @@ M4 looks different, without the front LED light
 
 This wiki is divided into the following sections:
 
-[0x01 specifications](https://github.com/cosailer/4e03/wiki/specifications)
+[0x01 specifications](https://github.com/cosailer/4e03/wiki/0x01-specifications)
 lists the hardware and software of the powerbank
 
 [0x02 arduino test](https://github.com/cosailer/4e03/wiki/0x02-arduino-test-code)
