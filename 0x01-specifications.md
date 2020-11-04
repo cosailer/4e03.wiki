@@ -1,4 +1,4 @@
-# hardware
+# original hardware
 **[E4]**
 
 epilot_E4.pdf is the schematic of hardware E4, board version: 08/05/2017. The main components are listed below:
@@ -39,7 +39,7 @@ TOMO_M4.pdf is the schematic of hardware M4, board version 20160308-V3.0. Apart 
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_front_s.jpg" height="400">
 
-# firmware
+# original firmware
 
 **[E4 and S4]**
 
