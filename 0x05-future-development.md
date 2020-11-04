@@ -7,8 +7,8 @@ I have another interesting way to add the I2C sensor boards, since the signal li
 to monitor the discharge current(however unreliable, they are still useful information), the port enable on PD1 can be moved to PD0 to free up the UART TX, then connect the TX pin to one USB port to output to PC. 
 
 some ideas:
-1. upgrade atmega168pa to atmega328pb, more pin, more flash/ram/eeprom
-2. remove sensor U8, move the connection from PB4 to PC0 to add the ability to measure usb input voltage
+1. upgrade atmega168pa to atmega328pb, more pin, more flash/ram/eeprom [done]
+2. remove sensor U8, move the connection from PB4 to PC0 to add the ability to measure usb input voltage [done]
 3. change the backlight led to change color of the display [done]
 4. change the button to a softer one or a touch button [done]
 5. add invidual enable pin for each charger IC instead of two ICs per pin on PB6 and PB7
@@ -19,4 +19,6 @@ some ideas:
 10. add I2C sensor boards on the USB output port
 11. lead the ICSP header outside the case for programming [done]
 12. onboard MT5033 has a upgraded version MT5035
-12. onboard TP4055 has a upgraded version TP4057
+13. onboard TP4055 has a upgraded version TP4057
+14. measure the energy efficiency of E4 and M4.
+15. E4,S4 and M4 all have current measurement, maybe it can be used to measure the actual energy output for the whole powerbank.
