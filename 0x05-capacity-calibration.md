@@ -20,14 +20,14 @@ The following picture shows the internal data combined with external measurement
 
 In the zoomed section, when battery drops to around 2.6V, the 2.8v voltage regulator U5 finally crashed and dropped to 1.75v. The MCU is still working, but the back light will not work. Boost converter shortly gave out when battery drops 2.5V. To maintain the usb_out above 5V, the battery should be above 2.75V.
 
-<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u.png" height="600">
+<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u.png">
 
 
 The internal current reading on the other hand matches with external measurements pretty well.
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_i_small.png" height="480">
 
-<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_i.png" height="600">
+<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_i.png">
 
 With the voltage output and current output, the energy output can be calculated as 20804mWh. We can calculate the efficiency as 20804/26920=77.3%. By dividing the energy output evenly, 10 for example, we have the following 10 level gauge graph with respect to the battery voltage.
 
