@@ -8,7 +8,7 @@ The picture below shows the discharge curve of a UR18650ZY battery, measured wit
 
 To obtain similar graph for the power-bank, not only the internal data are collected, the power logger is also used to validate the internal data. The easiest way to send out the data via the uart port of the m328pb. Since the original E4 does not have uart port, some modification is done:
 
-The following picture shows the internal data combined with external measurement. Two torch bulb are connected parallel to form a 0.7A load. For some reason the voltage reading from m328pb is a little high, but for capacity calibration, it is not an issue.
+The following picture shows the internal data combined with external measurement. Two torch bulb are connected parallel to form a 0.7A load. For some reason the voltage reading from m328pb is a little high, but for capacity calibration, it is not an issue. The batteries used are 4 no name batteries, with capacity measured beforehand: 6424mWh, 6811mWh, 6711mWh, 6974mWh, totally 26920mWh.
 
 1. vcc: m328pb measured vcc
 2. u_in: the measured voltage on charge input pin
@@ -29,13 +29,13 @@ The internal current reading on the other hand matches with external measurement
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_i.png" height="600">
 
-With the voltage output and current output, the energy output can be calculated. By dividing the energy output evenly, we have the following 10 level gauge graph with respect to the battery voltage.
+With the voltage output and current output, the energy output can be calculated as 20804mWh. We can calculate the efficiency as 20804/26920=77.3%. By dividing the energy output evenly, 10 for example, we have the following 10 level gauge graph with respect to the battery voltage.
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_capacity_gauge.png" height="480">
 
 [100 level gauge](https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_capacity.png)
 
-Now that the voltage of different energy level is obtained, the table can be stored in mcu eeprom, which can be updated easily.
+Now that the voltage of different energy level is obtained, the table can be stored in mcu eeprom, which can be updated easily later, since the battery discharge curve changes. 
 
 NOTE: all graphs are generated with python scripts that can be found in epilot_e4_s4\E4_log
 1. 02.7z: logged data of E4, both internal and external measurements
