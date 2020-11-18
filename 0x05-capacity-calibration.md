@@ -11,9 +11,9 @@ To obtain similar graph for the power-bank, not only the internal data are colle
 The following picture shows the internal data combined with external measurement. Two torch bulb are connected parallel to form a 0.7A load. For some reason the voltage reading from m328pb is a little high, but for capacity calibration, it is not an issue. The batteries used are 4 no name batteries, with capacity measured beforehand: 6424mWh, 6811mWh, 6711mWh, 6974mWh, totally 26920mWh.
 
 1. vcc: m328pb measured vcc
-2. u_in: the measured voltage on charge input pin
-3. u_out: the measured voltage on the boost converter output pin
-4. b1-b4: measured battery voltage
+2. u_in: m328pb measured voltage on charge input pin
+3. u_out: m328pb measured voltage on the boost converter output pin
+4. b1-b4: m328pb measured battery voltage
 5. u_load: external measurement on the power logger
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u_small.png" height="480">
