@@ -18,7 +18,7 @@ The following picture shows the internal data combined with external measurement
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u_small.png" height="480">
 
-In the zoomed section, when battery drops to around 2.6V, the 2.8v voltage regulator U5 finally crashed and dropped to 1.75v. The MCU is still working, but the back light will not work. Boost converter shortly gave out when battery drops 2.5V. To maintain the usb_out above 5V, the battery should be above 2.75V.
+In the zoomed section, when battery drops to around 2.6V, the 2.8v voltage regulator U5 finally crashed and dropped to 1.75v. The MCU is still working, but the back light will not work. Boost converter shortly gave out when battery drops 2.5V. To maintain the u_load above 4.5V (usb_out above 5V), the battery should be above 2.75V.
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u.png">
 
