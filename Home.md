@@ -17,14 +17,20 @@ M4 looks different, without the front LED light
 This wiki is divided into the following sections:
 
 [0x01 specifications](https://github.com/cosailer/4e03/wiki/0x01-specifications)
-lists the hardware and software of the powerbank
+lists the hardware and software information of the powerbank
 
 [0x02 arduino test](https://github.com/cosailer/4e03/wiki/0x02-arduino-test-code)
-discuss the initial arduino code for the powrbank
+initial arduino test code
 
-[0x03 4e03 firmware development](https://github.com/cosailer/4e03/wiki/0x03-4e03-firmware-development)
-project main development section 
+[0x03 E4 and S4 firmware development](https://github.com/cosailer/4e03/wiki/0x03-E4-and-S4-firmware-development)
+development section for hardware E4 and S4
 
-[0x04 future developments](https://github.com/cosailer/4e03/wiki/0x04-future-development)
-future ideas
+[0x04 M4 firmware development](https://github.com/cosailer/4e03/wiki/0x04-M4-firmware-development)
+development section for hardware M4
+
+[0x05 capacity calibration](https://github.com/cosailer/4e03/wiki/0x05-capacity-calibration)
+calibrate battery level
+
+[0x06 future developments](https://github.com/cosailer/4e03/wiki/0x06-future-development)
+development ideas
 
