@@ -52,5 +52,14 @@ To actually program the device, it is recommended to use PICkit 3/4. PICkit 2 is
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_0_s.jpg" height="400">
 
+current consumption comparison:
 
+```
+                                       | original hardware + stock firmware | modified hardware + 4e03 firmware
+system on, back light on , booster on  |    17.87 mA                        |    17.39 mA
+system on, back light off, booster on  |    3.79 mA                         |    3.79 mA
+system on, back light off, booster off |     X                              |    2.49 mA
+system sleep                           |    1.35 mA + 3.65 mA pulses        |    1.43 mA
+```
 
+I am not really sure why sleep current is higher than before, but since there is no 3.65 mA pulses every few seconds, maybe it is more energy efficient.
