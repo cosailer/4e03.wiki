@@ -4,13 +4,16 @@ This project is an attempt to develop an alternate firmware for the Epilot E4 po
 
 There are two hardware versions(E4 and S4) that I know, but currently version E4 and S4 are not on the market anymore. Another similar powerbank named TOMO M4, which has the same UI and functions as the E4 can still be found. However, M4 uses a PIC16F1933 and has no programmimg port on board. Support on M4 is planned after E4 and S4.
 
+E4 and S4 look similar like the left image below, M4 looks different like the right image below, without the front LED light.
+
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_cover.jpg" height="200">
-
-E4 and S4 look similar
-
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_cover.jpg" height="200">
 
-M4 looks different, without the front LED light
+The two pictures below shows the device running custom firmware
+
+<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_new.jpg" height="400">
+<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_new.jpg" height="400">
+
 
 # wiki layout
 
