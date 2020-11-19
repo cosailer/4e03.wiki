@@ -63,3 +63,5 @@ system sleep                           |    1.35 mA + 3.65 mA pulses  |    1.43 
 ```
 
 I am not really sure why sleep current is higher than before, but since there is no 3.65 mA pulses every few seconds, maybe it is more energy efficient.
+
+Another mcu update candidate is PIC16F19156, it offers 2KB SRAM and 12bit ADC. but programming with PICkit 2 is not straight forward.
