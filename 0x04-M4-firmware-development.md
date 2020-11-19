@@ -40,7 +40,7 @@ result: cut the trace around the USB connector very carefully with a drill, and 
 
 **Voltage consideration**
 
-The onboard PIC16F1933 can work from 1.8v to 5.5v. But consider the voltage input is 5v, the voltage divider pin RB4 gets 2.5v. Therefore 2.5v should be a minimum  operation voltage. 2.8v or 3.0v, 3.3v can also be work.
+The onboard PIC16F1933 can work from 1.8v to 5.5v. But consider the voltage input is 5v, the voltage divider pin RB4 gets 2.5v. Therefore 2.5v should be a minimum  operation voltage. 2.8v or 3.0v should also work, 3.3v is a little too high, because the battery can discharge to voltage below 3v, the voltage regulate will not function properly.
 
 # Firmware development
 
