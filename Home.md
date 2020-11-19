@@ -14,7 +14,7 @@ The two pictures below shows the device running the firmware 4e03
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_new.jpg" height="400">
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_new.jpg" height="400">
 
-The most distinguishable difference between stock firmware and 4e03 firmware is the detection of charge input and output load. During the development, several issues were presented, so the automatic wake function in sleep mode when attaching charging cable( or the usb load) is not implemented. This is mostly to prevent the wake and sleep loop. The usb detect function for M4 is also removed due to unreliable hardware. To initiate charging input or output, simply press the button to wake the device. When charging current drops to 0, the device goes back to sleep. If the charging cable is plugged in, the device will not sleep.
+The most distinguishable difference between stock firmware and 4e03 firmware is the detection of charge input and output load. During the development, several issues were presented, so the automatic wake function in sleep mode when attaching charging cable( or the usb load) is not implemented. This is mostly to prevent the wake and sleep loop. The usb detect function for M4 is also removed due to unreliable hardware. To initiate charging input or output, simply press the button to wake the device. When charging current drops to 0, the device goes back to sleep. If the input charging cable is plugged in, the device will not sleep.
 
 # wiki layout
 
