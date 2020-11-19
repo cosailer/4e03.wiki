@@ -6,7 +6,9 @@ The picture below shows the discharge curve of a UR18650ZY battery, measured wit
 
 [larger image](https://raw.githubusercontent.com/cosailer/4e03/master/image/UR18650ZY.png)
 
-To obtain similar graph for the power-bank, not only the internal data are collected, the power logger is also used to validate the internal data. The easiest way to send out the data via the uart port of the m328pb. Since the original E4 does not have uart port, some modification is done:
+To obtain similar graph for the power-bank, not only the internal data are collected, the power logger is also used to validate the internal data. The easiest way to send out the data via the uart port of the m328pb. Since the original E4 does not have uart port, some modification is done. The following image shows the measurement setup. Please note that this is the initial one pc setup. Due to some current interference the later measurements are done on two pcs, one pc receive data from E4 and one pc receive data from the power logger. Both of them send data through serial port. 
+
+<img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/power_logger.jpg" height="480">
 
 The following picture shows the internal data combined with external measurement. Two torch bulb are connected parallel to form a 0.7A load. For some reason the voltage reading from m328pb is a little high, but for capacity calibration, it is not an issue. The batteries used are 4 no name batteries, with capacity measured beforehand: 6424mWh, 6811mWh, 6711mWh, 6974mWh, totally 26920mWh.
 
@@ -18,7 +20,7 @@ The following picture shows the internal data combined with external measurement
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u_small.png" height="480">
 
-In the zoomed section, when battery drops to around 2.6V, the 2.8v voltage regulator U5 finally crashed and dropped to 1.75v. The MCU is still working, but the back light will not work. Boost converter shortly gave out when battery drops 2.5V. To maintain the u_load above 4.5V (usb_out above 5V), the battery should be above 2.75V.
+In the zoomed section, when battery drops to around 2.6V, the 2.8v voltage regulator U5 finally crashed and dropped to 1.75v. The MCU is still working, but the back light will not work. Boost converter shortly gave out when battery drops 2.5V. To maintain the u_load above 4.5V (u_out above 5V), the battery should be above 2.75V. It is therefore not recommended to discharge the battery too much. 
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_u.png">
 
