@@ -9,7 +9,7 @@ E4 and S4 look similar like the left image below, M4 looks different like the ri
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_cover.jpg" height="200">
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_cover.jpg" height="200">
 
-The two pictures below shows the device running custom firmware
+The two pictures below shows the device running the firmware 4e03
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_new.jpg" height="400">
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/M4_new.jpg" height="400">
