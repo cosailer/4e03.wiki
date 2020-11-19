@@ -23,5 +23,13 @@ hardware modifications for E4:
 
 <img src="https://raw.githubusercontent.com/cosailer/4e03/master/image/E4_mod.jpg" height="400">
 
+current consumption comparison:
 
-
+```
+                                       | original E4 + stock firmware | modified E4 + 4e03 firmware
+system on, back light on , booster on  |    9.90 mA                   |    9.30 mA
+system on, back light off, booster on  |    X                         |    3.58 mA
+system on, back light off, booster off |    4.72 mA                   |    3.33 mA
+system sleep                           |    0.65 mA                   |    0.36 mA
+```
+I cannot tell if the boost converter is on or not for the original current consumption measurement. However the sleep current is definitely reduce a lot, although it is still far from perfect.
